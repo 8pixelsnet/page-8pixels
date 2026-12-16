@@ -48,3 +48,5 @@ footer a { margin: 0 8px; }
 .follow { margin: 16px 0 0; display: flex; align-items: center; gap: 6px; }
 .follow a { display: inline-flex; align-items: center; gap: 6px; font-weight: bold; }
 .follow img { height: 20px; }
+.feature { border-color: var(--pink); }
+.feature .cta { margin-bottom: 0; }
