@@ -50,3 +50,4 @@ footer a { margin: 0 8px; }
 .follow img { height: 20px; }
 .feature { border-color: var(--pink); }
 .feature .cta { margin-bottom: 0; }
+.feature h2 { font-size: 2.2rem; margin: 0 0 .3em; text-shadow: 3px 3px 0 #5a0a4a; }
