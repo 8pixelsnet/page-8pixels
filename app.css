@@ -12,8 +12,7 @@ header img { width: 360px; max-width: 80%; }
 .tag { color: var(--muted); margin: 0; }
 section { background: rgba(18, 26, 51, .92); border: 2px solid #1d2b55; border-radius: 6px; padding: 24px; margin: 24px 0; }
 .hero { border-color: var(--cyan); }
-.video { position: relative; padding-top: 56.25%; margin: 16px 0; background: #000; }
-.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video { display: block; position: relative; padding-top: 56.25%; margin: 16px 0; background: #000; }
 .notify { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .notify input { flex: 1 1 220px; padding: 12px; font-size: 1rem; border: 2px solid var(--cyan); border-radius: 4px; background: #0b1020; color: var(--text); }
 .btn { display: inline-block; padding: 12px 20px; font-size: .95rem; border: 0; border-radius: 4px; background: var(--cyan); color: #06202a; cursor: pointer; text-decoration: none; }
@@ -27,10 +26,9 @@ section { background: rgba(18, 26, 51, .92); border: 2px solid #1d2b55; border-r
 .card small { color: var(--muted); display: block; }
 footer { text-align: center; color: var(--muted); padding: 24px 0; font-size: .9rem; }
 footer a { margin: 0 8px; }
-.video { cursor: pointer; }
 .video img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.video .play { position: absolute; inset: 0; display: grid; place-items: center; font-size: 5rem; color: #fff; text-shadow: 0 0 24px #000, 0 0 8px #000; background: rgba(0,0,0,.15); transition: background .2s; }
-.video:hover .play { background: rgba(0,0,0,0); color: var(--cyan); }
+.video .play { inset: 0; margin: auto; width: clamp(64px, 12%, 100px); height: auto; filter: drop-shadow(0 2px 8px rgba(0,0,0,.6)); transition: transform .2s; }
+.video:hover .play { transform: scale(1.12); }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 20px 0 28px; }
 .btn.big { display: inline-flex; align-items: center; gap: 12px; padding: 16px 26px; font-size: 1.1rem; border: 3px solid #0a3a5a; box-shadow: 4px 4px 0 #0a3a5a; transition: transform .1s, box-shadow .1s; }
 .btn.big:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #0a3a5a; }
